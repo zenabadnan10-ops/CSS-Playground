@@ -66,6 +66,6 @@ css-playground/
 
 ## Screenshots
 
-![Color Lab & Font Studio](./src/assets/images/screenshots/Screenshot 2026-08-10 010604.png)
-![Grid Builder & Flex Factory](./src/assets/images/screenshots/Screenshot 2026-08-10 010604.png)
-![Magic Button & Motion Control](./src/assets/images/screenshots/Screenshot 2026-08-10 010604.png)
+![Color Lab & Font Studio](./src/assets/images/screenshots/color-lab-font-studio.png)
+![Grid Builder & Flex Factory](./src/assets/images/screenshots/color-lab-font-studio.png)
+![Magic Button & Motion Control](./src/assets/images/screenshots/magic-button-motion-control.png)
