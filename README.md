@@ -27,10 +27,10 @@ To get started with CSS Playground, follow these steps:
 1. Start the Vite development server using `npm run dev` or `yarn dev`
 2. Open your web browser and navigate to `http://localhost:3000`
 
-## 💻 Usage
+## Usage
 CSS Playground is designed to be user-friendly and easy to navigate. Simply open the application in your web browser and explore the different sections, including color, typography, grid, flexbox, buttons, and animation. Each section provides interactive examples and customizable options, allowing you to experiment and learn about various CSS concepts.
 
-## 📂 Project Structure
+## Project Structure
 ```markdown
 css-playground/
 |-- index.html
@@ -64,8 +64,8 @@ css-playground/
 |-- eslint.config.js
 ```
 
-## 📸 Screenshots
+## Screenshots
 
-![Homepage](./assets/homepage.png)
-![Color Lab](./assets/color-lab.png)
-![Grid Builder](./assets/grid-builder.png)
+![Color Lab & Font Studio](./src/assets/images/screenshots/Screenshot 2026-08-10 010604.png)
+![Grid Builder & Flex Factory](./src/assets/images/screenshots/Screenshot 2026-08-10 010604.png)
+![Magic Button & Motion Control](./src/assets/images/screenshots/Screenshot 2026-08-10 010604.png)
