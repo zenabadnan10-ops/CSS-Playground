@@ -66,6 +66,11 @@ css-playground/
 
 ## Screenshots
 
+### Color Lab & Font Studio
 ![Color Lab & Font Studio](./src/assets/images/screenshots/color-lab-font-studio.png)
-![Grid Builder & Flex Factory](./src/assets/images/screenshots/color-lab-font-studio.png)
+
+### Grid Builder & Flex Factory
+![Grid Builder & Flex Factory](./src/assets/images/screenshots/grid-builder-flex-factory.png)
+
+### Magic Button & Motion Control
 ![Magic Button & Motion Control](./src/assets/images/screenshots/magic-button-motion-control.png)
