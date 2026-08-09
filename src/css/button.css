@@ -59,3 +59,107 @@
     text-align: center;
     margin-bottom: -100px;
 }
+
+#magic-btn.purple-btn {
+    background-color: rgb(193, 0, 196);
+    color: var(--background-color);
+    font-family: var(--main-font);
+    font-size: var(--large-text);
+    letter-spacing: 0.1rem;
+    padding: 15px 25px;
+    border: 1px solid rgb(193, 0, 196);
+    border-radius: var(--large-radius);
+    cursor: pointer;
+    text-align: center;
+    transition: background-color var(--normal-transition), border var(--normal-transition), transform var(--normal-transition);
+}
+
+#magic-btn.purple-btn:hover {
+    background-color: rgb(216, 116, 255);
+    border: 1px solid rgb(216, 116, 255);
+    transform: scale(1.1);
+}
+
+#magic-btn.purple-btn:active {
+    background-color: rgb(109, 0, 131);
+    border: 1px solid rgb(109, 0, 131);
+    transform: scale(0.98) translateY(-2px);
+}
+
+#magic-btn.yellow-btn {
+    background-color: rgb(251, 255, 16);
+    color: var(--background-color);
+    font-family: var(--main-font);
+    font-size: var(--large-text);
+    letter-spacing: 0.1rem;
+    padding: 15px 25px;
+    border: 1px solid rgb(251, 255, 16);
+    border-radius: var(--large-radius);
+    cursor: pointer;
+    text-align: center;
+    transition: background-color var(--normal-transition), border var(--normal-transition), transform var(--normal-transition);
+}
+
+#magic-btn.yellow-btn:hover {
+    background-color: rgb(255, 251, 120);
+    border: 1px solid rgb(255, 251, 120);
+    transform: scale(1.1);
+}
+
+#magic-btn.yellow-btn:active {
+    background-color: rgb(166, 177, 0);
+    border: 1px solid rgb(166, 177, 0);
+    transform: scale(0.98) translateY(-2px);
+}
+
+#magic-btn.red-btn {
+    background-color: rgb(255, 43, 43);
+    color: var(--background-color);
+    font-family: var(--main-font);
+    font-size: var(--large-text);
+    letter-spacing: 0.1rem;
+    padding: 15px 25px;
+    border: 1px solid rgb(255, 43, 43);
+    border-radius: var(--large-radius);
+    cursor: pointer;
+    text-align: center;
+    transition: background-color var(--normal-transition), border var(--normal-transition), transform var(--normal-transition);
+}
+
+#magic-btn.red-btn:hover {
+    background-color: rgb(255, 67, 67);
+    border: 1px solid rgb(255, 67, 67);
+    transform: scale(1.1);
+}
+
+#magic-btn.red-btn:active {
+    background-color: rgb(149, 0, 0);
+    border: 1px solid rgb(149, 0, 0);
+    transform: scale(0.98) translateY(-2px);
+}
+
+#magic-btn.pink-btn {
+    background-color: rgb(255, 68, 227);
+    color: var(--background-color);
+    font-family: var(--main-font);
+    font-size: var(--large-text);
+    letter-spacing: 0.1rem;
+    padding: 15px 25px;
+    border: 1px solid rgb(255, 68, 227);
+    border-radius: var(--large-radius);
+    cursor: pointer;
+    text-align: center;
+    transition: background-color var(--normal-transition), border var(--normal-transition), transform var(--normal-transition);
+}
+
+#magic-btn.pink-btn:hover {
+    background-color: rgb(250, 115, 255);
+    border: 1px solid rgb(250, 115, 255);
+    transform: scale(1.1);
+}
+
+#magic-btn.pink-btn:active {
+    background-color: rgb(167, 0, 156);
+    border: 1px solid rgb(167, 0, 156);
+    transform: scale(0.98) translateY(-2px);
+}
